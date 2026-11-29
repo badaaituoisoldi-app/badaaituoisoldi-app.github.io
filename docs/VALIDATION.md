@@ -320,5 +320,5 @@ formato condiviso), più `git diff --check`. NON eseguita la suite Playwright/ax
 `tests/browser.cjs`: l'aggiunta sono due `<li>` dentro una lista esistente, ma non è stata
 verificata nel browser a 320, 390 e 1440 px.
 
-Da non dimenticare: le due voci parlano di funzioni che esistono solo dalla 1.3.0. Il merge
-pubblica il sito, quindi va fatto quando la 1.3.0 è su Google Play.
+Unita il 29 novembre 2026 su richiesta del titolare, prima che la 1.3.0 sia su Google Play:
+finché non esce, le due voci descrivono funzioni che la 1.2.2 non ha.
