@@ -341,3 +341,7 @@ NON eseguita la suite Playwright/axe di `tests/browser.cjs`: sul computer di lav
 Firefox), e la suite parte da `chromium.launch`. Le immagini nuove hanno testo alternativo che descrive le
 cifre (una per tema, l'altra nascosta dalle classi `is-light`/`is-dark` come per le altre schermate), ma il
 contrasto e l'ordine di lettura non sono stati misurati con axe.
+
+Correzione dello stesso giorno: nelle prime versioni delle immagini il bordo del widget spariva lungo la curva
+degli angoli (segnalato dal titolare, visto ingrandendo i pixel). Le immagini sono state rifatte ridisegnando
+il bordo con la geometria vera del widget; controllati a occhio gli angoli ingranditi, chiari e scuri.
