@@ -120,6 +120,8 @@ details p{font-size:var(--f2);color:var(--muted);padding-bottom:var(--s3)}
 .shot .phone{width:100%;max-width:17.5rem;margin-inline:auto}
 .shot h3{margin-top:var(--s5)}
 .shot p{margin-top:var(--s2);color:var(--muted)}
+.widgets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:var(--s6);margin-top:var(--s6)}
+.widgets img{max-width:100%;height:auto}
 .also{max-width:50.625rem;margin-top:var(--s6);color:var(--muted)}
 .also ul{margin-top:var(--s2);padding-left:1.25em}
 .backup-section{background:var(--soft);border-block:1px solid var(--line)}
