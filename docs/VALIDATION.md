@@ -341,4 +341,3 @@ NON eseguita la suite Playwright/axe di `tests/browser.cjs`: sul computer di lav
 Firefox), e la suite parte da `chromium.launch`. Le immagini nuove hanno testo alternativo che descrive le
 cifre (una per tema, l'altra nascosta dalle classi `is-light`/`is-dark` come per le altre schermate), ma il
 contrasto e l'ordine di lettura non sono stati misurati con axe.
-
