@@ -345,3 +345,10 @@ contrasto e l'ordine di lettura non sono stati misurati con axe.
 Correzione dello stesso giorno: nelle prime versioni delle immagini il bordo del widget spariva lungo la curva
 degli angoli (segnalato dal titolare, visto ingrandendo i pixel). Le immagini sono state rifatte ridisegnando
 il bordo con la geometria vera del widget; controllati a occhio gli angoli ingranditi, chiari e scuri.
+
+Allineamento (visto dal titolare in uno screenshot): le tre schede condividono tre righe con una sottogriglia
+(immagine, titolo, testo), e i widget poggiano sulla stessa linea, quindi i titoli stanno alla stessa altezza
+anche se il widget grande e' piu' alto. `styles.css` ora e' di 11.870 byte, sempre sotto i 12.000. Controllato
+a 1366 px in scuro e a 390 px in chiaro (senza `loading="lazy"` nell'anteprima, per l'intermittenza dello
+strumento).
+
