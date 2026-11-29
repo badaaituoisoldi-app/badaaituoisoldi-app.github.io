@@ -306,3 +306,19 @@ affermazione è omessa. L'apertura usa ancora lo screenshot del mese
 fornito: il nuovo screenshot dopo la correzione dell'app non è arrivato.
 L'API GitHub è anch'essa bloccata; l'esito della creazione della pull
 request va riportato separatamente dal salvataggio del branch.
+
+## Aggiornamento del 28 novembre 2026 (app 1.3.0)
+
+Aggiunte due voci alla lista «E poi» delle due pagine (il widget per la schermata Home e la
+data scelta da un calendario) e aggiornate le date di `sitemap.xml`; nessuna modifica a
+grafica, immagini o CSS. Le funzioni citate vengono dal `CHANGELOG` e dalle prove su
+emulatore del ramo `release/1.3.0` del repository dell'app, non dalla scheda Play.
+
+Eseguiti: `python3 scripts/check_site.py site` (nessun `.js`, nessun `<script`, nessun
+segnaposto, nessun file oltre 100 KB) e `python3 scripts/play_links.py` (collegamenti Play nel
+formato condiviso), più `git diff --check`. NON eseguita la suite Playwright/axe di
+`tests/browser.cjs`: l'aggiunta sono due `<li>` dentro una lista esistente, ma non è stata
+verificata nel browser a 320, 390 e 1440 px.
+
+Unita il 29 novembre 2026 su richiesta del titolare, prima che la 1.3.0 sia su Google Play:
+finché non esce, le due voci descrivono funzioni che la 1.2.2 non ha.
