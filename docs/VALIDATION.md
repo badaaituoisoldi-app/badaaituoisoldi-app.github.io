@@ -351,4 +351,3 @@ Allineamento (visto dal titolare in uno screenshot): le tre schede condividono t
 anche se il widget grande e' piu' alto. `styles.css` ora e' di 11.870 byte, sempre sotto i 12.000. Controllato
 a 1366 px in scuro e a 390 px in chiaro (senza `loading="lazy"` nell'anteprima, per l'intermittenza dello
 strumento).
-
