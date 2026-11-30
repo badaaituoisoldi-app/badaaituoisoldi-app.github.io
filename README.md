@@ -25,7 +25,7 @@ Se il collegamento esiste già, verifica che punti alla cartella `site/` di ques
 - `site/assets/feature-graphic.png`: immagine Open Graph/Twitter fornita dal titolare.
 - `site/assets/fonts/`: DM Sans locale, precaricato con `font-display: swap`, e licenza OFL.
 - `site/sitemap.xml`: le due pagine pubbliche e le due informative sulla privacy (stesso dominio, repository `bada-privacy`), con `lastmod` da aggiornare quando una pagina cambia. `site/robots.txt` indica la sitemap ai motori di ricerca. `.nojekyll` mantiene la pubblicazione statica.
-- `site/googled1ab6881418e76fe.html`: file di verifica della proprietà per Google Search Console (una riga, 53 byte, come lo ha dato Google). Non va cancellato né modificato: Google lo ricontrolla ogni tanto. Non sta nella sitemap.
+- `site/googled1ab6881418e76fe.html` e la copia identica `site/en/googled1ab6881418e76fe.html`: file di verifica della proprietà per Google Search Console (una riga, 53 byte, come li ha dati Google; il primo per `https://badaaituoisoldi-app.github.io/`, il secondo per una proprietà sulla sola pagina inglese `…/en/`). Non vanno cancellati né modificati: Google li ricontrolla ogni tanto. Non stanno nella sitemap.
 - `originals/`: i sei poster PNG ricevuti, i PNG sorgente delle schermate (`app-2026-10-19/`) e gli scatti grezzi del widget (`widget-2026-11-29/`, con `crop.py` e le note), esclusi dalla cartella pubblicata, con i dati di prova e gli script che le hanno prodotte.
 - `scripts/check_site.py`: guardia dei file da pubblicare.
 - `scripts/play_links.py`: formato unico dei collegamenti a Google Play e verifica degli URL scritti nell’HTML.
