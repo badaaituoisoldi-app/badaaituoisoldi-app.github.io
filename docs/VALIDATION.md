@@ -351,3 +351,12 @@ Allineamento (visto dal titolare in uno screenshot): le tre schede condividono t
 anche se il widget grande e' piu' alto. `styles.css` ora e' di 11.870 byte, sempre sotto i 12.000. Controllato
 a 1366 px in scuro e a 390 px in chiaro (senza `loading="lazy"` nell'anteprima, per l'intermittenza dello
 strumento).
+
+Ritocchi del 30 novembre (richiesti dal titolare guardando la pagina): widget, titoli e testi della sezione
+«Il disponibile» centrati nella loro colonna (solo `.widgets`, le altre sezioni non cambiano); meno spazio tra
+«Cosa fa, in tre schermate» e la sezione widget, perche' due sezioni di fila con lo stesso sfondo sommavano i
+due margini (da circa 185 a circa 90 px a 1306 px e a 390 px); la frase sulla scorciatoia dice «Aggiungi spesa»
+dal menu dell'icona dell'app, sulla home o nella lista delle applicazioni, senza il gesto, perche' un tocco
+semplice sull'icona apre l'app e il menu compare con la pressione prolungata (scorciatoia statica, dalla 1.2.0).
+`styles.css` e' di 11.962 byte, sotto i 12.000. Non risolto: a circa 900 px la scheda «Grande» va a capo da
+sola. Non eseguiti Playwright e axe (niente Chromium sul computer).
