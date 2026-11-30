@@ -322,3 +322,32 @@ verificata nel browser a 320, 390 e 1440 px.
 
 Unita il 29 novembre 2026 su richiesta del titolare, prima che la 1.3.0 sia su Google Play:
 finché non esce, le due voci descrivono funzioni che la 1.2.2 non ha.
+
+## Aggiornamento del 29 novembre 2026 (esempi del widget)
+
+Nuova sezione «Sulla schermata Home» / «On your Home screen» nelle due pagine, con i tre widget (piccolo,
+medio, grande) in tema chiaro e scuro, e due regole in `styles.css` (11.753 byte, sotto il limite di
+12.000). Dodici immagini WebP nuove, la più grande di 21,3 KB. Le immagini sono ritagli di scatti dell'app
+1.3.0 su emulatore Android 14 con i dati di `originals/app-2026-10-19/seed.cjs`: il disponibile reale del
+widget (346,43 €) coincide con quello della schermata Mese già sul sito. Come sono state fatte:
+`originals/widget-2026-11-29/LEGGIMI.md`.
+
+Eseguiti: `python3 scripts/check_site.py site`, `python3 scripts/play_links.py`, `git diff --check`; ogni
+riferimento a file (`src`/`href`) delle due pagine esiste (54 controllati: all'inizio la pagina inglese
+puntava a `assets/` invece che a `../assets/`, trovato con l'anteprima e corretto); anteprima in Firefox
+headless a 390 e 1440 px, in chiaro e in scuro, e aperta in Zen Browser.
+
+NON eseguita la suite Playwright/axe di `tests/browser.cjs`: sul computer di lavoro non c'è Chromium (solo
+Firefox), e la suite parte da `chromium.launch`. Le immagini nuove hanno testo alternativo che descrive le
+cifre (una per tema, l'altra nascosta dalle classi `is-light`/`is-dark` come per le altre schermate), ma il
+contrasto e l'ordine di lettura non sono stati misurati con axe.
+
+Correzione dello stesso giorno: nelle prime versioni delle immagini il bordo del widget spariva lungo la curva
+degli angoli (segnalato dal titolare, visto ingrandendo i pixel). Le immagini sono state rifatte ridisegnando
+il bordo con la geometria vera del widget; controllati a occhio gli angoli ingranditi, chiari e scuri.
+
+Allineamento (visto dal titolare in uno screenshot): le tre schede condividono tre righe con una sottogriglia
+(immagine, titolo, testo), e i widget poggiano sulla stessa linea, quindi i titoli stanno alla stessa altezza
+anche se il widget grande e' piu' alto. `styles.css` ora e' di 11.870 byte, sempre sotto i 12.000. Controllato
+a 1366 px in scuro e a 390 px in chiaro (senza `loading="lazy"` nell'anteprima, per l'intermittenza dello
+strumento).
