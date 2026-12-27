@@ -360,3 +360,12 @@ dal menu dell'icona dell'app, sulla home o nella lista delle applicazioni, senza
 semplice sull'icona apre l'app e il menu compare con la pressione prolungata (scorciatoia statica, dalla 1.2.0).
 `styles.css` e' di 11.962 byte, sotto i 12.000. Non risolto: a circa 900 px la scheda «Grande» va a capo da
 sola. Non eseguiti Playwright e axe (niente Chromium sul computer).
+
+## 27 dicembre 2026: sito rifatto per la 2.0
+
+- `python3 scripts/check_site.py site` e `python3 scripts/play_links.py` (ora tre link per pagina): passati. CSS 8.694 byte.
+- `tests/browser.cjs` (Chrome 159), aggiornato al nuovo impaginato: passati i 12 casi (it/en, 320, 390, 1440 px, chiaro e scuro).
+- Pagine guardate a 320, 390, 768, 1440 px in italiano e a 390 e 1440 px (scuro) in inglese; nessun errore in console né risorse mancanti.
+- Cliccati in italiano (390 px) e inglese (1440 px): salto al contenuto, tutti i `<details>`, cambio lingua, logo. Interruttore del tema provato dal test. Indirizzi dell’informativa: 200.
+- Frasi sui permessi confrontate con l’APK di produzione: nessun permesso Internet né SMS.
+- Non provato: il sito pubblicato, un telefono vero, lettori di schermo, l’apertura effettiva dei link a Google Play e `mailto:`.

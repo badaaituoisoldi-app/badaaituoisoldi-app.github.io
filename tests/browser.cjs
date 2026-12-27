@@ -58,9 +58,10 @@ const auditTags = ["wcag2a", "wcag2aa", "wcag21aa"];
               await image.elementHandle(),
             );
           }
+          // Per ogni immagine visibile con due varianti di tema: true se è quella scura.
           const visibleShots = () =>
-            page.locator(".shot .screen-link:visible").evaluateAll((links) =>
-              links.map((link) => link.classList.contains("is-dark")),
+            page.locator("img.is-light:visible, img.is-dark:visible").evaluateAll((imgs) =>
+              imgs.map((img) => img.classList.contains("is-dark")),
             );
           const pageBackground = () =>
             page.evaluate(() => getComputedStyle(document.body).backgroundColor);
@@ -74,12 +75,12 @@ const auditTags = ["wcag2a", "wcag2aa", "wcag21aa"];
               await page.locator(`label:has(#tema-${choice})`).click();
             assert.deepEqual(
               await visibleShots(),
-              [wantDark, wantDark, wantDark],
+              Array(10).fill(wantDark),
               `Screens follow the theme (${label}, ${choice})`,
             );
             assert.equal(
               await pageBackground(),
-              wantDark ? "rgb(22, 21, 27)" : "rgb(245, 245, 247)",
+              wantDark ? "rgb(18, 16, 38)" : "rgb(247, 246, 253)",
               `Page follows the theme switch (${label}, ${choice})`,
             );
           }
@@ -92,7 +93,7 @@ const auditTags = ["wcag2a", "wcag2aa", "wcag21aa"];
             language === "en" ? "it" : "en",
             `Other language link (${label})`,
           );
-          const shotSrcs = await page.locator(".shot img").evaluateAll((imgs) => imgs.map((i) => i.getAttribute("src")));
+          const shotSrcs = await page.locator("img.is-light, img.is-dark").evaluateAll((imgs) => imgs.map((i) => i.getAttribute("src")));
           assert(
             shotSrcs.every((src) => (language === "en") === src.endsWith("-en.webp")),
             `Screenshots match the page language (${label})`,

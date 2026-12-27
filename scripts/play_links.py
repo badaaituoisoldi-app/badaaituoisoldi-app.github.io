@@ -25,10 +25,10 @@ def main():
     for name, (language, campaign_page) in PAGES.items():
         path = root / name
         content = path.read_text()
-        expected = {f"{campaign_page}-hero", f"{campaign_page}-fine"}
+        expected = {f"{campaign_page}-{place}" for place in ("hero", "meta", "fine")}
         found = [match[1] for match in ANCHOR.finditer(content)]
-        if set(found) != expected or len(found) != 2:
-            errors.append(f"{name}: expected two Play links: {sorted(expected)}")
+        if set(found) != expected or len(found) != 3:
+            errors.append(f"{name}: expected three Play links: {sorted(expected)}")
 
         def replace(match):
             campaign = match[1]
