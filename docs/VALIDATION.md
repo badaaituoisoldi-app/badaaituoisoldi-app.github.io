@@ -369,3 +369,9 @@ sola. Non eseguiti Playwright e axe (niente Chromium sul computer).
 - Cliccati in italiano (390 px) e inglese (1440 px): salto al contenuto, tutti i `<details>`, cambio lingua, logo. Interruttore del tema provato dal test. Indirizzi dell’informativa: 200.
 - Frasi sui permessi confrontate con l’APK di produzione: nessun permesso Internet né SMS.
 - Non provato: il sito pubblicato, un telefono vero, lettori di schermo, l’apertura effettiva dei link a Google Play e `mailto:`.
+
+## 28 dicembre 2026: ritocchi SEO (solo in locale)
+
+- Titoli e descrizioni accorciati, anteprima `og-image.jpg` 1200 × 630, precaricamento della prima schermata, dati strutturati `MobileApplication` come `itemprop`.
+- `python3 scripts/check_site.py site` e `python3 scripts/play_links.py`: passati. SEOmator sulla copia locale legge i dati strutturati; le segnalazioni su canonical e hreflang dipendono dall’indirizzo locale.
+- Non eseguito `tests/browser.cjs` (manca Chromium) e pagine non guardate in un browser.

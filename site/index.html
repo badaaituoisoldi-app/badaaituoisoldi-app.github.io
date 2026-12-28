@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="H8N77YsVhI2NCr1UXwgFXQ5lyY9E4XVlJ5iuQwuu8so" />
-    <title>Bada! – ai tuoi soldi · app Android per il budget, offline e senza account</title>
+    <title>Bada! – ai tuoi soldi · app budget offline per Android</title>
     <meta
       name="description"
-      content="Segni entrate e spese e vedi quanto puoi ancora spendere questo mese. Gratis, senza account e senza pubblicità: l'app non ha nemmeno il permesso Internet."
+      content="Segni le spese e vedi quanto puoi ancora spendere questo mese. Gratis, senza account né pubblicità e senza permesso Internet."
     />
     <link
       rel="canonical"
@@ -45,10 +45,10 @@
     />
     <meta
       property="og:image"
-      content="https://badaaituoisoldi-app.github.io/assets/feature-graphic.png"
+      content="https://badaaituoisoldi-app.github.io/assets/og-image.jpg"
     />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="500" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
       content="Bada! – ai tuoi soldi, app per il budget personale."
@@ -56,7 +56,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:image"
-      content="https://badaaituoisoldi-app.github.io/assets/feature-graphic.png"
+      content="https://badaaituoisoldi-app.github.io/assets/og-image.jpg"
     />
     <link rel="icon" href="assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/icon.png" />
@@ -67,6 +67,8 @@
       type="font/woff2"
       crossorigin
     />
+    <link rel="preload" href="assets/screenshots/month-light.webp" as="image" media="(prefers-color-scheme: light)" />
+    <link rel="preload" href="assets/screenshots/month-dark.webp" as="image" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -84,18 +86,26 @@
         </div>
       </div>
     </header>
-    <main id="contenuto">
+    <main id="contenuto" itemscope itemtype="https://schema.org/MobileApplication">
+      <!-- Dati strutturati come attributi: la guardia non ammette script, quindi niente JSON-LD. -->
+      <meta itemprop="name" content="Bada! – ai tuoi soldi">
+      <meta itemprop="description" content="App Android per il budget personale: segni entrate e spese e vedi quanto puoi ancora spendere. Funziona offline, senza account e senza pubblicità.">
+      <meta itemprop="operatingSystem" content="Android">
+      <meta itemprop="applicationCategory" content="FinanceApplication">
+      <meta itemprop="inLanguage" content="it">
+      <meta itemprop="inLanguage" content="en">
+      <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="0"><meta itemprop="priceCurrency" content="EUR"></div>
       <section class="hero" aria-labelledby="titolo">
         <div class="wrap">
           <div class="hero-copy">
             <h1 id="titolo">Quanto puoi <br>ancora spendere.</h1>
             <p>Segna entrate e spese: Bada! toglie anche obiettivi e margine di sicurezza e ti mostra cosa resta del mese.</p>
             <!-- DA COMPLETARE: sostituire i pulsanti di testo con il badge ufficiale, scaricato da Google senza modifiche. -->
-            <a class="cta" data-play="home-hero" href="https://play.google.com/store/apps/details?id=com.bada.aituoisoldi&amp;hl=it&amp;utm_source=sito&amp;utm_campaign=home-hero">Scarica su Google Play</a>
+            <a class="cta" itemprop="installUrl" data-play="home-hero" href="https://play.google.com/store/apps/details?id=com.bada.aituoisoldi&amp;hl=it&amp;utm_source=sito&amp;utm_campaign=home-hero">Scarica su Google Play</a>
             <p class="facts">Gratis. Senza account, senza pubblicità.</p>
           </div>
           <div class="stage">
-            <div class="phone"><img class="is-light" src="assets/screenshots/month-light.webp" width="720" height="1600" alt="Schermata Bilancio mensile di novembre 2026, con entrate, spese, margine e le voci su cui puoi agire." fetchpriority="high"><img class="is-dark" src="assets/screenshots/month-dark.webp" width="720" height="1600" alt="Schermata Bilancio mensile di novembre 2026, con entrate, spese, margine e le voci su cui puoi agire." fetchpriority="high"></div>
+            <div class="phone"><img class="is-light" itemprop="screenshot" src="assets/screenshots/month-light.webp" width="720" height="1600" alt="Schermata Bilancio mensile di novembre 2026, con entrate, spese, margine e le voci su cui puoi agire." fetchpriority="high"><img class="is-dark" src="assets/screenshots/month-dark.webp" width="720" height="1600" alt="Schermata Bilancio mensile di novembre 2026, con entrate, spese, margine e le voci su cui puoi agire." fetchpriority="high"></div>
             <img class="zoom is-light" src="assets/screenshots/z-left-light.webp" width="900" height="296" alt="Disponibile reale: 374,02 €." ><img class="zoom is-dark" src="assets/screenshots/z-left-dark.webp" width="900" height="296" alt="Disponibile reale: 374,02 €." >
           </div>
         </div>

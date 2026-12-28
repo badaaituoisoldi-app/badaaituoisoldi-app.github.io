@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bada! – ai tuoi soldi · Android budget app with no Internet permission</title>
+    <title>Bada! – ai tuoi soldi · offline Android budget app</title>
     <meta
       name="description"
-      content="Record income and expenses and see what’s left to spend this month. Free, with no account or ads: the app does not even have Internet permission."
+      content="Record expenses and see what’s left to spend this month. A free app with no account, no ads and no Internet permission at all."
     />
     <link
       rel="canonical"
@@ -44,10 +44,10 @@
     />
     <meta
       property="og:image"
-      content="https://badaaituoisoldi-app.github.io/assets/feature-graphic.png"
+      content="https://badaaituoisoldi-app.github.io/assets/og-image.jpg"
     />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="500" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
       content="Bada! – mind your money, a personal budget app."
@@ -55,7 +55,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:image"
-      content="https://badaaituoisoldi-app.github.io/assets/feature-graphic.png"
+      content="https://badaaituoisoldi-app.github.io/assets/og-image.jpg"
     />
     <link rel="icon" href="../assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/icon.png" />
@@ -66,6 +66,8 @@
       type="font/woff2"
       crossorigin
     />
+    <link rel="preload" href="../assets/screenshots/month-light-en.webp" as="image" media="(prefers-color-scheme: light)" />
+    <link rel="preload" href="../assets/screenshots/month-dark-en.webp" as="image" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
@@ -83,18 +85,26 @@
         </div>
       </div>
     </header>
-    <main id="contenuto">
+    <main id="contenuto" itemscope itemtype="https://schema.org/MobileApplication">
+      <!-- Dati strutturati come attributi: la guardia non ammette script, quindi niente JSON-LD. -->
+      <meta itemprop="name" content="Bada! – ai tuoi soldi">
+      <meta itemprop="description" content="Android app for personal budgeting: record income and expenses and see what’s left to spend. Works offline, with no account and no ads.">
+      <meta itemprop="operatingSystem" content="Android">
+      <meta itemprop="applicationCategory" content="FinanceApplication">
+      <meta itemprop="inLanguage" content="it">
+      <meta itemprop="inLanguage" content="en">
+      <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="0"><meta itemprop="priceCurrency" content="EUR"></div>
       <section class="hero" aria-labelledby="titolo">
         <div class="wrap">
           <div class="hero-copy">
             <h1 id="titolo">Know what’s <br>left to spend.</h1>
             <p>Log income and spending. Bada! also takes out your goals and safety margin, then shows what’s left this month.</p>
             <!-- DA COMPLETARE: sostituire i pulsanti di testo con il badge ufficiale, scaricato da Google senza modifiche. -->
-            <a class="cta" data-play="en-hero" href="https://play.google.com/store/apps/details?id=com.bada.aituoisoldi&amp;hl=en&amp;utm_source=sito&amp;utm_campaign=en-hero">Get it on Google Play</a>
+            <a class="cta" itemprop="installUrl" data-play="en-hero" href="https://play.google.com/store/apps/details?id=com.bada.aituoisoldi&amp;hl=en&amp;utm_source=sito&amp;utm_campaign=en-hero">Get it on Google Play</a>
             <p class="facts">Free. No account, no ads.</p>
           </div>
           <div class="stage">
-            <div class="phone"><img class="is-light" src="../assets/screenshots/month-light-en.webp" width="720" height="1600" alt="Monthly balance screen for November 2026, with income, expenses, safety margin and the items you can act on." fetchpriority="high"><img class="is-dark" src="../assets/screenshots/month-dark-en.webp" width="720" height="1600" alt="Monthly balance screen for November 2026, with income, expenses, safety margin and the items you can act on." fetchpriority="high"></div>
+            <div class="phone"><img class="is-light" itemprop="screenshot" src="../assets/screenshots/month-light-en.webp" width="720" height="1600" alt="Monthly balance screen for November 2026, with income, expenses, safety margin and the items you can act on." fetchpriority="high"><img class="is-dark" src="../assets/screenshots/month-dark-en.webp" width="720" height="1600" alt="Monthly balance screen for November 2026, with income, expenses, safety margin and the items you can act on." fetchpriority="high"></div>
             <img class="zoom is-light" src="../assets/screenshots/z-left-light-en.webp" width="900" height="296" alt="Real available amount: 374,02 €." ><img class="zoom is-dark" src="../assets/screenshots/z-left-dark-en.webp" width="900" height="296" alt="Real available amount: 374,02 €." >
           </div>
         </div>
