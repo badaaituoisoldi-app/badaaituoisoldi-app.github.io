@@ -29,7 +29,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-off
 .brand strong{font-size:1.5rem;letter-spacing:-.04em}
 .brand small{font-size:.875rem}
 .controls{display:flex;gap:.5rem}
-.seg{display:inline-flex;margin:0;padding:0;border:0;border-radius:1.5rem;background:#fff;color:#1c1840;overflow:hidden;min-inline-size:0}
+.seg{display:inline-flex;margin:0;padding:0;border:0;border-radius:.875rem;background:#fff;color:#1c1840;overflow:hidden;min-inline-size:0}
 .seg label{position:relative;display:inline-flex}
 .seg input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
 .seg span,.seg a{display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;padding-inline:.5rem;font-size:.8125rem;font-weight:700;text-decoration:none}
@@ -43,18 +43,18 @@ a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-off
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;height:clamp(36rem,100svh - 5rem,44rem)}
 .hero-copy{align-self:center;padding-bottom:3rem}
 .hero-copy>p{margin-top:1.5rem;max-width:30rem;font-size:1.3125rem}
-.cta{display:inline-flex;align-items:center;justify-content:center;min-height:3.75rem;margin-top:2rem;padding-inline:2rem;border-radius:1rem;background:#fff;color:#1c1840;font-weight:700;text-decoration:none}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:3.75rem;margin-top:2rem;padding-inline:2rem;border-radius:.875rem;background:#fff;color:#1c1840;font-weight:700;text-decoration:none}
 .hero-copy>.facts{margin-top:1rem;font-size:1rem;font-weight:600}
 .stage,.tile{position:relative}
-.phone{width:21rem;margin-inline:auto;padding:.625rem;border-radius:1.875rem;background:#14112b;box-shadow:0 2.5rem 5rem #10083a75}
-.phone img{width:100%;border-radius:1.25rem}
-.zoom{position:absolute;left:50%;translate:-50% 0;border-radius:1.5rem;box-shadow:0 2rem 4rem #0a052c8c,0 .375rem 1.25rem #0a052c47}
+.phone{width:21rem;margin-inline:auto;padding:.625rem;border-radius:1rem;background:#14112b;box-shadow:0 2.5rem 5rem #10083a75}
+.phone img{width:100%;border-radius:.375rem}
+.zoom{position:absolute;left:50%;translate:-50% 0;border-radius:1rem;box-shadow:0 2rem 4rem #0a052c8c,0 .375rem 1.25rem #0a052c47}
 .stage .phone{margin-top:2rem}
 .stage .zoom{width:29rem;max-width:106%;top:8rem}
 .night{background:var(--night);color:#fff;padding-block:5rem}
 .proof{text-align:center}
 .trio{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;text-align:left}
-.trio li{background:#fff;color:#1c1840;border-radius:1.75rem;padding:1.75rem}
+.trio li{background:#fff;color:#1c1840;border-radius:.875rem;padding:1.75rem}
 .trio p{margin-top:.625rem;font-size:1rem;color:#4a456b}
 .proof details{max-width:42rem;margin:2rem auto 0;text-align:left;border-bottom:1px solid #fff3;border-top:1px solid #fff3}
 .more{margin-top:1rem;font-size:1rem}
@@ -64,7 +64,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-off
 .moment.flip .wrap{grid-template-columns:1.15fr 1fr}
 .moment.flip .say{order:2}
 .say p{margin-top:1.25rem;color:var(--muted);max-width:28rem}
-.tile{background:var(--tile);border-radius:2rem;height:30rem;overflow:clip}
+.tile{background:var(--tile);border-radius:1rem;height:30rem;overflow:clip}
 .tile .phone{width:18rem;margin-top:2.5rem}
 .tile .zoom{width:min(30rem,92%)}
 .t-year .zoom{top:11rem}
@@ -74,12 +74,15 @@ a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-off
 .pair article{display:flex;flex-direction:column}
 .pair h2{font-size:1.75rem}
 .pair p{margin-top:.5rem;color:var(--muted)}
-.shelf{flex:1;display:grid;place-items:center;margin-top:1.5rem;padding:2rem;border-radius:2rem;background:var(--tile);min-height:20rem}
-.shelf img{width:100%;max-width:26rem;border-radius:1.5rem;box-shadow:0 1.5rem 3rem #10083a40}
+.shelf{flex:1;display:grid;place-items:center;margin-top:1.5rem;padding:2rem;border-radius:1rem;background:var(--tile);min-height:20rem}
+.shelf img{width:100%;max-width:26rem;border-radius:.875rem;box-shadow:0 1.5rem 3rem #10083a40}
+/* Widget e importazione hanno già angoli disegnati nell'immagine: il ritaglio li segue, in proporzione. */
+.shelf img[src*="widget"]{border-radius:4.5% / 7.4%}
+.shelf img[src*="z-import"]{border-radius:3.8% / 6.6%}
 .game .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
 .game .say p{color:#d4d0fa}
 .cards{display:grid;gap:1rem;justify-items:center}
-.card{width:100%;max-width:30rem;border-radius:1.5rem;border:.75rem solid;background:currentColor}
+.card{width:100%;max-width:30rem;border-radius:.875rem;border:.75rem solid;background:currentColor}
 .card.is-light{color:#fff}
 .card.is-dark{color:#181b20}
 .know{padding-block:5rem}
